@@ -1,20 +1,30 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Matheus Rezende - Engenheiro Civil
 
-# Run and deploy your AI Studio app
+Website institucional profissional para Matheus da Silva Rezende, Engenheiro Civil.
 
-This contains everything you need to run your app locally.
+## Tecnologias
 
-View your app in AI Studio: https://ai.studio/apps/drive/17WFVOrVlEt7dfh4vdp5mJgSL3pBKvyZT
+- HTML5 (estrutura semântica)
+- CSS3 (estilos customizados)
+- JavaScript Vanilla (interatividade)
+- Bootstrap 5 (framework responsivo)
+- Bootstrap Icons (iconografia)
+- AOS (animações ao scroll)
 
-## Run Locally
+## Estrutura
 
-**Prerequisites:**  Node.js
+```
+├── index.html          # Página principal (SPA)
+├── css/
+│   ├── style.css       # Estilos principais
+│   └── responsive.css  # Media queries
+├── js/
+│   ├── main.js         # Funcionalidades principais
+│   ├── form-validation.js  # Validação do formulário
+│   └── portfolio-filter.js # Filtro do portfólio
+└── img/                # Imagens do site
+```
 
+## Executar Localmente
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Abra o arquivo `index.html` diretamente no navegador ou utilize um servidor local como o Live Server do VS Code.

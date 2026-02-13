@@ -1,0 +1,385 @@
+/* ==========================================
+   MATHEUS REZENDE - ENGENHEIRO CIVIL
+   Responsive Styles - Media Queries
+   ========================================== */
+
+/* ==========================================
+   EXTRA LARGE DESKTOP (≥ 1400px)
+   ========================================== */
+@media (min-width: 1400px) {
+  .hero-title {
+    font-size: 4rem;
+  }
+
+  .hero-stats {
+    gap: 4rem;
+  }
+}
+
+/* ==========================================
+   LARGE DESKTOP (≥ 1200px)
+   ========================================== */
+@media (min-width: 1200px) {
+  .testimonials-section .carousel-control-prev {
+    left: -25px;
+  }
+
+  .testimonials-section .carousel-control-next {
+    right: -25px;
+  }
+}
+
+/* ==========================================
+   DESKTOP (≥ 992px)
+   ========================================== */
+@media (max-width: 1199.98px) {
+  .testimonials-section .carousel-control-prev,
+  .testimonials-section .carousel-control-next {
+    display: none;
+  }
+}
+
+/* ==========================================
+   TABLET (768px - 991px)
+   ========================================== */
+@media (max-width: 991.98px) {
+  .section-padding {
+    padding: var(--spacing-lg) 0;
+  }
+
+  .hero-title {
+    font-size: 2.75rem;
+  }
+
+  .hero-stats {
+    gap: 2rem;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  /* Navbar mobile */
+  .navbar-collapse {
+    background: var(--branco);
+    padding: 1rem;
+    margin-top: 0.5rem;
+    border-radius: var(--border-radius-sm);
+    box-shadow: var(--shadow-md);
+  }
+
+  .navbar .nav-link {
+    padding: 0.75rem 1rem;
+  }
+
+  .navbar .nav-link::after {
+    display: none;
+  }
+
+  .btn-cta {
+    display: block;
+    text-align: center;
+    margin-top: 0.5rem;
+  }
+}
+
+/* ==========================================
+   MOBILE LANDSCAPE (576px - 767px)
+   ========================================== */
+@media (max-width: 767.98px) {
+  :root {
+    font-size: 15px;
+  }
+
+  .section-padding {
+    padding: 3rem 0;
+  }
+
+  /* Hero */
+  .hero-section {
+    min-height: auto;
+    padding-top: 100px;
+    padding-bottom: 3rem;
+  }
+
+  .hero-section .min-vh-100 {
+    min-height: auto !important;
+    padding: 2rem 0;
+  }
+
+  .hero-title {
+    font-size: 2.25rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.05rem;
+  }
+
+  .hero-name {
+    font-size: 1.25rem;
+    letter-spacing: 2px;
+  }
+
+  .hero-stats {
+    gap: 1.5rem;
+  }
+
+  .stat-number {
+    font-size: 1.75rem;
+  }
+
+  .stat-label {
+    font-size: 0.75rem;
+  }
+
+  .scroll-indicator {
+    display: none;
+  }
+
+  /* Section titles */
+  .section-title {
+    font-size: 1.75rem;
+  }
+
+  .section-subtitle {
+    font-size: 1rem;
+  }
+
+  /* About */
+  .about-image-placeholder {
+    aspect-ratio: 4/3;
+    max-width: 400px;
+    margin: 0 auto 2rem;
+  }
+
+  .qualification-card {
+    padding: 1rem;
+  }
+
+  .qualification-card i {
+    font-size: 1.5rem;
+  }
+
+  /* Services */
+  .service-card {
+    padding: 1.5rem;
+  }
+
+  /* Portfolio */
+  .portfolio-filters {
+    gap: 0.375rem;
+  }
+
+  .filter-btn {
+    padding: 6px 16px;
+    font-size: 0.8rem;
+  }
+
+  /* Differentials */
+  .differential-card {
+    padding: 1.5rem 1rem;
+  }
+
+  .differential-icon i {
+    font-size: 2.5rem;
+  }
+
+  /* Testimonials */
+  .testimonial-card {
+    padding: 2rem 1rem;
+  }
+
+  .testimonial-text {
+    font-size: 1rem;
+  }
+
+  /* Contact */
+  .contact-form-wrapper,
+  .contact-info-wrapper {
+    padding: 1.5rem;
+  }
+
+  /* Footer */
+  .footer {
+    text-align: center;
+  }
+
+  .footer-brand {
+    justify-content: center;
+  }
+
+  .footer-links,
+  .footer-contact {
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+
+  .footer-contact li {
+    justify-content: center;
+  }
+
+  /* WhatsApp float */
+  .whatsapp-float {
+    width: 52px;
+    height: 52px;
+    bottom: 1.25rem;
+    right: 1.25rem;
+  }
+
+  .whatsapp-float i {
+    font-size: 1.5rem;
+  }
+}
+
+/* ==========================================
+   MOBILE PORTRAIT (< 576px)
+   ========================================== */
+@media (max-width: 575.98px) {
+  :root {
+    font-size: 14px;
+  }
+
+  .hero-title {
+    font-size: 2rem;
+  }
+
+  .hero-cta {
+    flex-direction: column;
+  }
+
+  .hero-cta .btn {
+    width: 100%;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .hero-stats {
+    justify-content: space-between;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+
+  .service-icon {
+    width: 56px;
+    height: 56px;
+  }
+
+  .service-icon i {
+    font-size: 1.5rem;
+  }
+
+  .portfolio-overlay {
+    opacity: 1;
+    background: linear-gradient(to top, rgba(26, 60, 90, 0.9) 0%, rgba(26, 60, 90, 0.3) 60%, transparent 100%);
+  }
+
+  .portfolio-overlay h3 {
+    font-size: 1rem;
+  }
+
+  .portfolio-overlay p {
+    font-size: 0.8rem;
+  }
+
+  .contact-info-item {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+}
+
+/* ==========================================
+   PRINT STYLES
+   ========================================== */
+@media print {
+  .navbar,
+  .whatsapp-float,
+  .scroll-indicator,
+  .hero-cta,
+  .portfolio-filters,
+  .btn-cta {
+    display: none !important;
+  }
+
+  .hero-section {
+    min-height: auto;
+    background: none;
+    color: #000;
+    padding: 2rem 0;
+  }
+
+  .hero-overlay,
+  .hero-pattern {
+    display: none;
+  }
+
+  .hero-title,
+  .hero-name {
+    color: #000;
+  }
+
+  .hero-subtitle,
+  .hero-role,
+  .stat-label {
+    color: #333;
+  }
+
+  .differentials-section {
+    background: #f5f5f5;
+    color: #000;
+  }
+
+  .differential-card h3,
+  .differential-card p {
+    color: #000;
+  }
+
+  .footer {
+    background: #f5f5f5;
+    color: #000;
+  }
+
+  body {
+    font-size: 12pt;
+  }
+
+  section {
+    break-inside: avoid;
+  }
+}
+
+/* ==========================================
+   REDUCED MOTION
+   ========================================== */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .scroll-indicator {
+    animation: none;
+  }
+
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
